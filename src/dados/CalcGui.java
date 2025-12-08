@@ -45,8 +45,6 @@ public class CalcGui  extends JFrame{
         num2.setBounds(4, 119, 150, 27);
         num2.setFont(ft2);
 
-      
-
         //limpar:***
         JButton btnLimpar = new JButton("C");
         btnLimpar.setBounds(4, 160, 85, 25);
@@ -193,7 +191,7 @@ public class CalcGui  extends JFrame{
         principal.setLocationRelativeTo(null);
         principal.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         principal.setVisible(true);
-
+        
     }
 
 }

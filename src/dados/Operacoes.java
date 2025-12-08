@@ -1,5 +1,4 @@
 package dados;
-
 import javax.swing.JOptionPane;
 
 public class Operacoes {
@@ -34,8 +33,7 @@ public class Operacoes {
         double f = num1;
         while (num1 > 2) {
             f = f*(num1 - 1);
-            num1 --;
-            
+            num1 --; 
         }
         return f;
     }
@@ -44,9 +42,6 @@ public class Operacoes {
 
         return 3.1415;
     }
-
-
-
 
     //Getters and Setters:***
     public double getNum1() {
@@ -61,6 +56,4 @@ public class Operacoes {
     public void setNum2(double num2) {
         this.num2 = num2;
     }
-
-
 }
