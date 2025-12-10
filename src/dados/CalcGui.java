@@ -2,6 +2,7 @@ package dados;
 
 import javax.swing.JButton;
 import javax.swing.JFrame;
+import javax.swing.JOptionPane;
 import javax.swing.JTextField;
 import java.awt.Font;
 import java.awt.event.ActionEvent;
@@ -100,6 +101,18 @@ public class CalcGui  extends JFrame{
                 resultado.setText(re);
             }
         });
+        //Informação: **
+        JButton btnInfo = new JButton("info");
+        btnInfo.setBounds(194, 225, 85, 25);
+        btnInfo.setFont(ft2);
+        btnInfo.addActionListener(new ActionListener() {
+
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                JOptionPane.showMessageDialog(null, "Para operações de raiz quadrada, potenciação e fatorial\n usamos a primeira caixa de texto!");
+            }
+            
+        });
 
         //Soma:***
         JButton btnSoma = new JButton("+");
@@ -183,6 +196,7 @@ public class CalcGui  extends JFrame{
         principal.add(btnSubtracao);
         principal.add(btnMultiplicacao);
         principal.add(btnDivisao);
+        principal.add(btnInfo);
         
         //Configs**
         principal.setBounds(2,5,340,380);
