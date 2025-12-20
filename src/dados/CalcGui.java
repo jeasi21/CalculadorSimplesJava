@@ -1,5 +1,4 @@
 package dados;
-
 import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JOptionPane;
@@ -199,7 +198,7 @@ public class CalcGui  extends JFrame{
         principal.add(btnInfo);
         
         //Configs**
-        principal.setBounds(2,5,340,380);
+        principal.setBounds(2,5,300,380);
         principal.setLayout(null);
         principal.setResizable(false);
         principal.setLocationRelativeTo(null);
